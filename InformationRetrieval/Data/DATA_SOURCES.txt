@@ -1,0 +1,19 @@
+Data sources (all real, public, unmodified files)
+
+1. CISI test collection  (Data/CISI/)
+   1,460 abstracts of information-science articles, 112 queries, 3,114 expert relevance judgments.
+   Distributed by the Information Retrieval Group, University of Glasgow:
+   http://ir.dcs.gla.ac.uk/resources/test_collections/cisi/
+   Files copied from: https://github.com/ilieschibane/intelligent-information-retrieval-system (folder cisi/)
+
+2. UCI Student Performance dataset  (Data/Students/)
+   395 Mathematics + 649 Portuguese secondary-school student records (grades G1-G3, absences, failures, ...).
+   Cortez, P. (2008). Student Performance [Dataset]. UCI Machine Learning Repository.
+   https://doi.org/10.24432/C5TG7T   Licence: CC BY 4.0
+   Paper: Cortez, P. and Silva, A. (2008) 'Using data mining to predict secondary school student
+   performance', Proc. 5th Future Business Technology Conference (FUBUTEC 2008), Porto, pp. 5-12.
+   Files copied from: https://github.com/X1nzhe/Student-Performance-Data
+   Student IDs (MAT-001, POR-001, ...) are row numbers added by the loader; the dataset has no IDs.
+   Only academic columns are loaded; sensitive columns (alcohol, health, relationships, family) are ignored.
+
+3. Lab data  (Data/XMLs/book-store.xml) - from the COMP1859 lab code, used by menu option 9.
